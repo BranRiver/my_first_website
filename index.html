@@ -1,24 +1,101 @@
+
 <!DOCTYPE html>
 <html lang="zh">
 <head>
     <meta charset="UTF-8">
     <title>BranRiver 的个人主页</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; max-width: 800px; margin: 50px auto; padding: 20px; background-color: #f4f7f6; }
-        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-        h1 { color: #2c3e50; border-bottom: 3px solid #3498db; padding-bottom: 10px; }
-        .german-quote { font-style: italic; color: #16a085; background: #e8f8f5; padding: 15px; border-left: 5px solid #1abc9c; margin: 20px 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.7; max-width: 920px; margin: 40px auto; padding: 24px; background: linear-gradient(180deg, #eef3f8 0%, #f8fbfd 100%); color: #23313f; }
+        .card { background: white; padding: 36px; border-radius: 18px; box-shadow: 0 16px 40px rgba(35,49,63,0.10); border: 1px solid #dfe7ef; }
+        .hero { display: flex; align-items: flex-end; gap: 24px; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid #d9e3ec; }
+        .hero-text { flex: 1; }
+        .profile-photo { width: 140px; height: 140px; border-radius: 18px; object-fit: cover; display: block; border: 4px solid #e4edf5; flex-shrink: 0; }
+        h1 { color: #1f2f3d; font-size: 42px; letter-spacing: 0.5px; margin: 0; }
+        .subtitle { margin: 10px 0 0; color: #486173; font-size: 18px; }
+        .meta-line { margin: 14px 0 0; color: #5c7282; font-size: 15px; }
+        .meta-line span { display: inline-block; margin-right: 18px; }
+        h2 { color: #1f4e79; margin-top: 32px; margin-bottom: 12px; font-size: 22px; }
+        p { margin: 0 0 14px; }
+        .section { margin-top: 24px; }
+        .section-intro { color: #5b6f7f; }
+        .research-list { padding-left: 20px; margin: 12px 0 0; }
+        .research-list li { margin-bottom: 8px; }
+        .german-quote { font-style: italic; color: #215c57; background: #eef8f6; padding: 18px; border-left: 5px solid #2e8b7f; margin: 32px 0 0; border-radius: 8px; }
+        .info-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 18px; margin-top: 18px; }
+        .info-block { background: #f7fafc; border: 1px solid #dfe7ef; border-radius: 12px; padding: 18px; }
+        .info-block h3 { margin: 0 0 10px; color: #23435f; font-size: 16px; }
+        .info-block p { margin: 0; color: #526775; }
+        .education-list { margin: 10px 0 0; padding-left: 20px; color: #526775; }
+        .education-list li { margin-bottom: 8px; }
+        .skills-list { margin: 10px 0 0; padding-left: 20px; color: #526775; }
+        .skills-list li { margin-bottom: 8px; }
+        a { color: #1f5f96; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 700px) {
+            body { margin: 20px auto; padding: 14px; }
+            .card { padding: 22px; }
+            .hero { flex-direction: column; align-items: flex-start; }
+            h1 { font-size: 34px; }
+            .info-grid { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 <body>
     <div class="card">
-        <h1>临床医学研究主页</h1>
-        <p>欢迎！我是一名临床医学生，目前的研究重点包括：</p>
-        <ul>
-            <li><b>血液科项目：</b> 淋巴瘤相关研究</li>
-            <li><b>实验研究：</b> 化疗药物心脏毒性（斑马鱼胚胎模型）</li>
-            <li><b>数据工具：</b> Python & R 语言临床数据处理</li>
-        </ul>
+        <div class="hero">
+            <img class="profile-photo" src="images/branriver_selfie.png" alt="BranRiver 的头像">
+            <div class="hero-text">
+                <h1>Bran River</h1>
+                <p class="subtitle">个人学习主页</p>
+                <p class="meta-line">
+                    <span>临床医学学生</span>
+                    <span>血液科方向</span>
+                    <span>Python / R 数据分析</span>
+                </p>
+            </div>
+        </div>
+        <div class="section">
+            <h2>关于我</h2>
+            <p>目前正在学习如何建立自己的个人网页，也希望在这里整理我的研究方向、学习记录和学术兴趣。这个页面现在会逐步往正式的个人学术主页方向完善。</p>
+        </div>
+
+        <div class="section">
+            <h2>研究重点</h2>
+            <p class="section-intro">我是一名临床医学生，目前的研究重点和学习内容主要包括以下几个方向：</p>
+            <ul class="research-list">
+                <li><b>血液科项目：</b> 淋巴瘤相关研究</li>
+                <li><b>实验研究：</b> 化疗药物心脏毒性（斑马鱼胚胎模型）</li>
+                <li><b>数据工具：</b> Python 与 R 语言临床数据处理</li>
+            </ul>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-block">
+                <h3>教育与方向</h3>
+                <p>当前以临床医学学习为基础，逐步明确自己的研究方向，并希望将课程学习与科研训练结合起来。</p>
+                <ul class="education-list">
+                    <li><b>专业背景：</b> 临床医学</li>
+                    <li><b>当前阶段：</b> 医学生学习与科研训练并行</li>
+                    <li><b>关注方向：</b> 血液科相关研究与临床数据分析</li>
+                </ul>
+            </div>
+            <div class="info-block">
+                <h3>技能与工具</h3>
+                <p>正在逐步建立自己的基础技能组合，用于资料整理、数据处理和个人展示。</p>
+                <ul class="skills-list">
+                    <li>Python 基础数据处理</li>
+                    <li>R 语言入门分析</li>
+                    <li>HTML / CSS 网页基础</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>联系方式</h2>
+            <p>你可以先把这里当作预留区域，之后再放邮箱、学校信息、课题组主页或其他个人链接。</p>
+            <p><a href="https://github.com/BranRiver">我的 GitHub</a></p>
+        </div>
+
         <div class="german-quote">
             "Die Kunst des Heilens kann viele Leiden lindern, doch die Forschung ebnet den Weg zur Heilung." <br>
             — <i>(医术能减轻痛苦，而研究则铺平治愈之路。)</i>
