@@ -8,6 +8,7 @@
 </head>
 <body>
     <section id="hero-section" aria-label="Hero entrance">
+        <div class="hero-bg-placeholder"></div>
         <div class="hero-bg"></div>
         <div class="hero-overlay"></div>
         <div class="hero-inner">
@@ -20,9 +21,9 @@
                 </div>
             </div>
         </div>
-        <div class="scroll-indicator" aria-hidden="true">
+        <button class="scroll-indicator" id="scroll-down-trigger" type="button" aria-label="Scroll to formal content">
             <span class="scroll-arrow"></span>
-        </div>
+        </button>
     </section>
 
     <div id="formal-content">
@@ -165,29 +166,89 @@
     </div>
     <script>
         (function () {
+            const hero = document.getElementById("hero-section");
+            const formalContent = document.getElementById("formal-content");
             const navbar =
-                document.getElementById('site-header') ||
-                document.querySelector('.site-header') ||
-                document.querySelector('header');
+                document.getElementById("site-header") ||
+                document.querySelector(".site-header") ||
+                document.querySelector("header");
+            const scrollTrigger = document.getElementById("scroll-down-trigger");
 
-            function updateNavbarState() {
+            if (!hero || !formalContent || !navbar) return;
+
+            const mobileQuery = window.matchMedia("(max-width: 768px)");
+
+            function updateNavbarVisibility() {
                 const threshold = window.innerHeight * 0.6;
                 const scrolledPast = window.scrollY > threshold;
 
-                if (!navbar) return;
-
                 if (scrolledPast) {
-                    navbar.classList.add('navbar-visible');
-                    navbar.classList.remove('navbar-hidden');
+                    navbar.classList.add("navbar-visible");
+                    navbar.classList.remove("navbar-hidden");
                 } else {
-                    navbar.classList.add('navbar-hidden');
-                    navbar.classList.remove('navbar-visible');
+                    navbar.classList.add("navbar-hidden");
+                    navbar.classList.remove("navbar-visible");
                 }
             }
 
-            updateNavbarState();
-            window.addEventListener('scroll', updateNavbarState, { passive: true });
-            window.addEventListener('resize', updateNavbarState);
+            function applyFormalContentOffset() {
+                if (!mobileQuery.matches) {
+                    formalContent.style.paddingTop = "0px";
+                    navbar.classList.remove("is-collapsed");
+                    return;
+                }
+
+                if (navbar.classList.contains("is-collapsed") || navbar.classList.contains("navbar-visible")) {
+                    formalContent.style.paddingTop = (navbar.offsetHeight + 20) + "px";
+                } else {
+                    formalContent.style.paddingTop = "0px";
+                }
+            }
+
+            function scrollToFormalContent() {
+                formalContent.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }
+
+            if (scrollTrigger) {
+                scrollTrigger.addEventListener("click", scrollToFormalContent);
+            }
+
+            const heroObserver = new IntersectionObserver(
+                (entries) => {
+                    const entry = entries[0];
+                    const heroStillVisible = entry.isIntersecting && entry.intersectionRatio > 0.35;
+
+                    if (mobileQuery.matches) {
+                        if (heroStillVisible) {
+                            navbar.classList.remove("is-collapsed");
+                        } else {
+                            navbar.classList.add("is-collapsed");
+                        }
+                        applyFormalContentOffset();
+                    }
+                },
+                {
+                    threshold: [0, 0.15, 0.35, 0.6, 1]
+                }
+            );
+
+            heroObserver.observe(hero);
+
+            window.addEventListener("scroll", updateNavbarVisibility, { passive: true });
+            window.addEventListener("resize", function () {
+                updateNavbarVisibility();
+                applyFormalContentOffset();
+            });
+            mobileQuery.addEventListener("change", function () {
+                updateNavbarVisibility();
+                applyFormalContentOffset();
+            });
+
+            updateNavbarVisibility();
+            applyFormalContentOffset();
         })();
     </script>
 </body>
