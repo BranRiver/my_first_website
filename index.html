@@ -7,8 +7,27 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <section id="hero-section" aria-label="Hero entrance">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+            <div class="hero-layout">
+                <div class="hero-initials">B.R.</div>
+                <div class="hero-divider" aria-hidden="true"></div>
+                <div class="hero-copy-block">
+                    <h1 class="hero-title">“Stay hungry, stay foolish”</h1>
+                    <p class="hero-author">Steve Jobs</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-arrow"></span>
+        </div>
+    </section>
+
+    <div id="formal-content">
     <div class="site-shell">
-        <header class="site-header">
+        <header class="site-header navbar-hidden" id="site-header">
             <div class="header-quote">
                 <strong>“Man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.”</strong>
                 <span>“一个人内心必须保有混沌，才能孕育出一颗舞动的星。” 尼采</span>
@@ -144,5 +163,33 @@
             <small>医术能减轻痛苦，而研究则铺平治愈之路。</small>
         </footer>
     </div>
+    </div>
+    <script>
+        (function () {
+            const navbar =
+                document.getElementById('site-header') ||
+                document.querySelector('.site-header') ||
+                document.querySelector('header');
+
+            function updateNavbarState() {
+                const threshold = window.innerHeight * 0.6;
+                const scrolledPast = window.scrollY > threshold;
+
+                if (!navbar) return;
+
+                if (scrolledPast) {
+                    navbar.classList.add('navbar-visible');
+                    navbar.classList.remove('navbar-hidden');
+                } else {
+                    navbar.classList.add('navbar-hidden');
+                    navbar.classList.remove('navbar-visible');
+                }
+            }
+
+            updateNavbarState();
+            window.addEventListener('scroll', updateNavbarState, { passive: true });
+            window.addEventListener('resize', updateNavbarState);
+        })();
+    </script>
 </body>
 </html>
