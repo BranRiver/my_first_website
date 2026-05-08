@@ -288,7 +288,8 @@ h1 {
 
 .section-title {
     margin: 0;
-    font-size: 14px;
+    font-size: 24px;
+    font-weight: 700;
     letter-spacing: 1.1px;
     text-transform: uppercase;
     color: var(--brand);
@@ -589,6 +590,9 @@ h1 {
     }
 
     .site-header {
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
         margin: 0;
         width: 100%;
         padding: 8px 15px;
@@ -616,13 +620,15 @@ h1 {
     }
 
     .header-tools {
-        width: 100%;
+        width: max-content;
         min-width: 0;
-        display: flex;
+        display: inline-flex;
+        flex-direction: row !important;
         flex-wrap: nowrap;
         align-items: center;
-        justify-content: space-between;
+        justify-content: center;
         gap: 8px;
+        margin: 0 auto;
     }
 
     .header-tools::before {
@@ -635,11 +641,14 @@ h1 {
         line-height: 1;
         color: var(--brand-deep);
         white-space: nowrap;
+        margin-right: 8px;
     }
 
     .lang-switch {
         flex: 0 0 auto;
         display: inline-flex;
+        flex-wrap: nowrap;
+        white-space: nowrap;
         max-width: 100%;
         overflow: hidden;
         border: 1px solid var(--line);
@@ -650,9 +659,9 @@ h1 {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        min-width: 38px;
+        min-width: 36px;
         height: 32px;
-        padding: 0 8px;
+        padding: 0 7px;
         font-size: 13px;
         white-space: nowrap;
         overflow: hidden;
