@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>血液科研究生复试面试题库 · Bran River</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#12384f;--blue:#0f5c7a;--line:#d7e2e9;--muted:#526979;--gold:#e9b761}
+body{margin:0;background:#f2f6f9;color:var(--navy);font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{width:min(1120px,92%);margin:auto}
+header,nav,.row,.tools,.marks,.between{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.between{justify-content:space-between}
+header{padding:20px 0;font-size:14px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.brand{font:bold 23px Georgia,serif;letter-spacing:.3px;color:var(--navy)}
+button,input,select,.action{font:inherit;font-size:14px;color:inherit;background:white;border:1px solid #cbdbe4;padding:10px 14px;border-radius:8px;min-height:44px}
+button,select,.action{cursor:pointer}
+button:hover,.action:hover{border-color:var(--blue);text-decoration:none}
+button[aria-pressed=true],.primary{background:var(--navy);color:white;border-color:var(--navy)}
+.banner{background:radial-gradient(ellipse at top right,#21657a,transparent 65%),var(--navy);color:white;padding:clamp(22px,4vw,44px);border-radius:16px;gap:24px}
+.banner>div:first-child{flex:1 1 460px}
+.kicker{font-size:12px;letter-spacing:2px;font-weight:600;color:var(--gold)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(24px,3vw,36px);margin:8px 0;line-height:1.4}
+.banner p{font-size:15px;color:#deebf1;max-width:570px}
+.start{background:var(--gold);border:0;color:#102e42;font-weight:bold;margin-top:20px;padding-inline:20px}
+.start:hover{background:#ffce7e}
+.stats{flex:1 1 230px;max-width:310px;background:#ffffff0e;border:1px solid #ffffff38;padding:20px;border-radius:12px;font-size:14px}
+.stats strong{font-size:25px}
+progress{display:block;width:100%;height:9px;accent-color:var(--gold);margin:12px 0 16px}
+.stats small{color:#d7e7ef;display:block;margin-top:10px}
+.tools{margin:24px 0 12px}
+input{flex:1 1 240px;min-width:0}
+select{max-width:100%;text-overflow:ellipsis}
+#chapter{width:260px}
+#results{font-size:14px;color:var(--muted)}
+.info{margin:14px 0 26px;font-size:14px;color:var(--muted)}
+h2{font-size:19px;margin:24px 0 12px;line-height:1.55}
+article{display:flex;gap:20px;background:white;border:1px solid var(--line);padding:24px;margin-bottom:14px;border-radius:12px}
+.number{font:600 15px/2.1 Consolas,monospace;color:var(--blue);border-top:3px solid var(--gold)}
+.body{flex:1;min-width:0;overflow-wrap:anywhere}
+.en{font:600 20px/1.5 Georgia,serif}
+.zh{color:var(--muted);margin-top:6px}
+[data-lang=en] .zh,[data-lang=zh] .en{display:none}
+[data-lang=zh] .zh{color:var(--navy);font-size:18px;margin:0}
+.marks{margin-top:16px;gap:8px}
+.marks button{min-height:38px;padding:6px 12px;font-size:13px}
+.marks [data-mark=star][aria-pressed=true]{background:#fff3d6;color:#774e04;border-color:#d5ab55}
+.marks [data-mark=done][aria-pressed=true]{background:#146658;border-color:#146658}
+footer{padding:28px 0 52px;color:var(--muted);font-size:14px}
+dialog{color:inherit;border:0;width:min(580px,94vw);padding:24px;border-radius:14px;max-height:90dvh}
+dialog::backdrop{background:#082538ad}
+dialog h2{margin:12px 0}
+dialog article{padding:18px;display:block;background:#f6f9fc}
+dialog .number{display:inline-block;margin-bottom:12px}
+#clock{font:600 21px Consolas,monospace}
+#empty{padding:36px;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ .stats{max-width:none;padding:14px}
+ .banner{gap:16px}
+ .tools{gap:8px;margin-top:16px}
+ .tools input,#chapter{width:100%;flex:auto}
+ .tools select:not(#chapter){flex:1;min-width:0}
+ article{gap:12px;padding:16px}
+ .en{font-size:18px}
+ .marks button{padding:6px 8px}
+ .marks{gap:5px}
+ header{padding:14px 0}
+ .brand{font-size:20px}
+ dialog{padding:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand home" href="../../index.html#formal-content">Bran River</a>
+<nav><a class="home" href="../../index.html#formal-content">返回主页</a><a id="download" href="./" download="hematology-210.html">下载离线版 ↓</a></nav>
+</header>
+<main>
+<section class="banner between">
+<div>
+<div class="kicker" lang="en">HEMATOLOGY &nbsp; / &nbsp; INTERVIEW PRACTICE</div>
+<h1>血液科研究生复试面试题库</h1>
+<p>这是我准备复试时整理的 195 道面试题和 15 个专业术语，共 12 章。希望你能用它练习开口表达，找到自己的回答方式。</p>
+<button class="start" id="start">模拟面试 · 随机 5 题 →</button>
+</div>
+<div class="stats">
+<div class="between"><span>已掌握</span><span><strong id="done">0</strong> / 210</span></div>
+<progress aria-label="掌握进度" max="210" value="0"></progress>
+<div class="between"><span id="stars"></span><span id="review"></span></div>
+<small id="storage">进度仅保存在当前浏览器中，离线版独立记录。</small>
+</div>
+</section>
+<div class="tools">
+<input id="query" type="search" placeholder="搜索题号、中英文关键词，如 AML" aria-label="搜索题目">
+<select id="chapter" aria-label="章节"><option value="">全部章节</option></select>
+<select id="filter" aria-label="复习状态"><option value="">全部状态</option><option value="star">我的收藏</option><option value="review">待复习</option><option value="done">已掌握</option><option value="new">未标记进度</option></select>
+<select id="language" aria-label="显示语言"><option value="both">中英双语</option><option value="en">仅英文</option><option value="zh">仅中文</option></select>
+</div>
+<div class="between"><span id="results" role="status"></span><button id="reset">清除筛选</button></div>
+<div id="empty" hidden>没有符合条件的条目，请换个关键词或清除筛选。</div>
+<div id="list"></div>
+</main>
+<footer class="between"><span>Bran River · 个人备考资料，非官方题库，仅供学习交流。题目不附标准答案。</span><a id="guide" href="../">学习资源与练习建议</a><a href="#top">回到顶部 ↑</a></footer>
+</div>
+<dialog id="mock" aria-labelledby="round">
+<div class="between"><h2 id="round"></h2><button id="exit">退出练习</button></div>
+<div class="between" id="timing"><span>每题建议用时 90 秒</span><span id="clock"></span></div>
+<div id="question"></div>
+<div class="between"><button id="reveal">显示中文</button><button id="next" class="primary">下一题 →</button></div>
+</dialog>
+<script>
+const chapters = [
+    {title: "一、自我认知、报考动机与个人规划（第 1–20 题）", questions: [
+        [1, "Please give a 1- to 3-minute self-introduction.", "请进行 1-3 分钟自我介绍。"],
+        [2, "Why did you choose to pursue a graduate degree in hematology?", "你为什么选择报考血液内科专业？"],
+        [3, "Compared with other specialties, what attracts you most about hematology?", "与其他科室相比，血液内科最吸引你的地方是什么？"],
+        [4, "Why did you choose to apply to our university/hospital's Department of Hematology?", "你为什么选择报考我校/我院血液内科？"],
+        [5, "Please share your overall understanding of hematology as a medical discipline.", "谈谈你对血液内科这个学科的整体认知。"],
+        [6, "Are you familiar with the common subspecialties within hematology? Please briefly introduce them.", "你了解血液内科的常见亚专业方向吗？请简单介绍。"],
+        [7, "Which topics in hematology interested you most during your undergraduate studies?", "本科阶段你对血液内科哪些知识点最感兴趣？"],
+        [8, "What do you consider to be your strengths and weaknesses?", "你觉得自己的优势和不足分别是什么？"],
+        [9, "What did you gain and learn from your clinical rotation in hematology?", "你在血液科实习中有哪些收获与体会？"],
+        [10, "What types of hematology cases did you encounter during your undergraduate internship?", "本科实习期间，你在血液内科接触过哪些病例？"],
+        [11, "What was the biggest challenge you faced during your undergraduate studies, and how did you overcome it?", "本科阶段你遇到的最大困难是什么？如何解决的？"],
+        [12, "Through what channels do you usually learn and update your knowledge of hematology?", "你平时通过哪些途径学习血液科专业知识？"],
+        [13, "What is your study and research plan for your master's program over the next three years?", "你读研期间的学习与科研计划是什么？（对未来 3 年硕士阶段的学习和生活有什么规划？）"],
+        [14, "After graduation, do you plan to pursue clinical practice, academic research, or further education such as a PhD?", "毕业后你想从事临床工作、科研工作还是继续深造？"],
+        [15, "What core qualities and professional attributes should a hematologist possess?", "你认为血液科医生应具备哪些核心素质和职业素养？"],
+        [16, "What is the significance of teamwork in the diagnosis and treatment of hematologic diseases?", "你认为团队协作在血液内科诊疗中有什么意义？"],
+        [17, "How do you view the high workload, high risk, and intense pressure typical of hematology?", "你如何看待血液内科工作强度大、风险高、压力大的特点？"],
+        [18, "Do you think you can adapt to the combined pressure of clinical rotations and research in hematology?", "你觉得自己能否适应血液内科的临床轮转和科研压力？"],
+        [19, "How would you handle a situation where a task assigned by your supervisor conflicts with your own plan?", "如果导师安排的任务与你的计划冲突，你会怎么处理？"],
+        [20, "If you are not admitted in this interview, how will you respond and plan your next steps?", "如果复试失利，你将如何应对与规划后续发展？"]
+    ]},
+    {title: "二、专业基础理论（造血、代谢与检查原理）（第 21–28 题）", questions: [
+        [21, "What are the fundamental characteristics of hematopoietic stem cells (HSCs), and how is hematopoiesis regulated?", "造血干细胞的基本特性和造血调控机制是怎样的？"],
+        [22, "How are red blood cells, white blood cells, and platelets produced, and what are their primary functions?", "红细胞、白细胞、血小板是如何生成的，它们的功能是什么？"],
+        [23, "Please describe the metabolic pathways of iron, vitamin B12, and folic acid.", "铁代谢、维生素 B12 和叶酸的代谢机制是怎样的？"],
+        [24, "What is the pathogenesis of immune-mediated hematologic disorders?", "免疫性血液病的发病机制是怎样的？"],
+        [25, "How is the hematopoietic microenvironment related to hematologic diseases?", "造血微环境和血液病有什么关系？"],
+        [26, "What are the principles behind common laboratory tests used in hematology?", "血液科常用实验室检查的原理是什么？"],
+        [27, "How is anemia classified, and what are its common causes, diagnostic approach, and pathophysiology?", "贫血有哪些分类标准、常见病因、诊断思路和病理生理？"],
+        [28, "How do the Chinese and WHO hemoglobin cutoffs for anemia differ, and what blood-volume factors must be considered when interpreting hemoglobin levels?", "我国与 WHO 诊断贫血的血红蛋白标准有何差异？临床判定贫血时需排除哪些血容量干扰因素？"]
+    ]},
+    {title: "三、红细胞疾病（贫血与红细胞增多）（第 29–58 题）", questions: [
+        [29, "What are the principles of treatment for iron deficiency anemia (IDA)?", "缺铁性贫血的治疗原则是什么？"],
+        [30, "How do you diagnose and treat iron deficiency anemia?", "缺铁性贫血如何诊断和治疗？"],
+        [31, "What is the role of hepcidin in iron metabolism and anemia of chronic disease, and how do the three stages of iron deficiency (ID, IDE, IDA) differ diagnostically?", "铁调素（hepcidin）在铁代谢及慢性病贫血中的作用是什么？缺铁性贫血的 ID、IDE、IDA 三期诊断标准有何不同？"],
+        [32, "What are the causes and clinical manifestations (both hematologic and neurologic) of megaloblastic anemia?", "巨幼细胞性贫血的病因及临床表现（血液系统与神经系统表现）是什么？"],
+        [33, "What are the pathogenesis, laboratory features, differential diagnosis, and treatment principles of megaloblastic anemia?", "巨幼细胞性贫血的发病机制、实验室检查特点、鉴别诊断及治疗原则是什么？"],
+        [34, "What are the key points in the diagnosis and management of megaloblastic anemia?", "巨幼细胞性贫血的诊疗要点有哪些？"],
+        [35, "Why does vitamin B12 deficiency cause neuropsychiatric symptoms, and why can folate supplementation alone worsen the neurologic damage?", "为什么维生素 B12 缺乏可引起神经精神症状，且单纯补充叶酸可能加重其神经损伤？"],
+        [36, "What are the definition, etiology, and pathogenesis of aplastic anemia (AA)?", "再生障碍性贫血的定义、病因及发病机制是什么？"],
+        [37, "How is aplastic anemia classified, and what are its diagnostic criteria?", "再生障碍性贫血的分型及诊断标准是什么？"],
+        [38, "What are the treatment principles and therapeutic regimens for aplastic anemia?", "再生障碍性贫血的治疗原则和治疗方案是什么？"],
+        [39, "How do you diagnose and manage aplastic anemia?", "再生障碍性贫血如何诊断和治疗？"],
+        [40, "What are the response criteria (CR, PR, NR) for aplastic anemia, and how do you distinguish AA from hypoplastic MDS and PNH?", "再生障碍性贫血的疗效标准（CR、PR、NR）以及非重型/重型 AA 与低增生 MDS、PNH 的关键鉴别点是什么？"],
+        [41, "What is the definition of hemolytic anemia, and how is it classified into intrinsic RBC defects versus extrinsic factors?", "溶血性贫血的定义与分类（红细胞内在缺陷 vs 红细胞外因素）是什么？"],
+        [42, "What are the clinical manifestations and laboratory findings of hemolytic anemia?", "溶血性贫血的临床表现及实验室检查特点是什么？"],
+        [43, "How do you differentiate between intravascular hemolysis and extravascular hemolysis?", "血管内溶血与血管外溶血的鉴别要点是什么？"],
+        [44, "How is hemolysis classified, and what are the mechanisms of intravascular and extravascular hemolysis?", "溶血的分类和血管内外溶血机制是怎样的？"],
+        [45, "What are the classification, diagnosis, and treatment principles of autoimmune hemolytic anemia (AIHA)?", "自身免疫性溶血性贫血的分类、诊断及治疗原则是什么？"],
+        [46, "How do you diagnose and treat autoimmune hemolytic anemia?", "自身免疫性溶血性贫血如何诊疗？"],
+        [47, "How do cold-antibody AIHA (CAD/CAS and PCH) and warm-antibody AIHA differ in antibody type, hemolytic mechanism, clinical features, and treatment?", "冷抗体型 AIHA（CAD/CAS 与 PCH）与温抗体型 AIHA 在抗体类型、溶血机制、临床表现和治疗上有何核心区别？"],
+        [48, "What are the etiology, clinical manifestations, and diagnostic methods for paroxysmal nocturnal hemoglobinuria (PNH)?", "阵发性睡眠性血红蛋白尿症的病因、临床表现及诊断方法是什么？"],
+        [49, "What are the treatment principles for paroxysmal nocturnal hemoglobinuria (PNH)?", "阵发性睡眠性血红蛋白尿症的治疗原则是什么？"],
+        [50, "What are the inheritance pattern, pathogenesis, and clinical manifestations of G6PD deficiency?", "葡萄糖-6-磷酸脱氢酶缺乏症的遗传方式、发病机制及临床表现是什么？"],
+        [51, "How is G6PD deficiency diagnosed and managed?", "葡萄糖-6-磷酸脱氢酶缺乏症的诊断及治疗原则是什么？"],
+        [52, "What are the inheritance pattern, pathogenesis, clinical features, and diagnostic methods of hereditary spherocytosis (HS)?", "遗传性球形红细胞增多症的遗传方式、发病机制、临床表现及诊断方法是什么？"],
+        [53, "What are the treatment principles for hereditary spherocytosis?", "遗传性球形红细胞增多症的治疗原则是什么？"],
+        [54, "How is thalassemia classified, and what are its underlying molecular mechanisms?", "珠蛋白生成障碍性贫血的分型及分子机制是什么？"],
+        [55, "What are the clinical manifestations and diagnostic methods for thalassemia?", "珠蛋白生成障碍性贫血的临床表现及诊断方法是什么？"],
+        [56, "What is sickle cell anemia (HbS disease), including its molecular mechanism, acute crisis types, and treatment principles such as hydroxyurea?", "什么是镰状细胞贫血（HbS 病）？其分子机制、急性危象类型及治疗原则（如羟基脲诱导 HbF）是什么？"],
+        [57, "What are the diagnostic criteria for polycythemia vera (PV)?", "真性红细胞增多症的诊断标准是什么？"],
+        [58, "What are the treatment principles for polycythemia vera?", "真性红细胞增多症的治疗原则是什么？"]
+    ]},
+    {title: "四、白细胞疾病与白血病（第 59–85 题）", questions: [
+        [59, "What are the definitions, grading, and common causes of leukopenia and agranulocytosis?", "白细胞减少症与粒细胞缺乏症的定义、分级及常见病因是什么？"],
+        [60, "What are the causes, clinical manifestations, and management strategies for agranulocytosis, especially when complicated by fever?", "粒细胞缺乏症的病因、临床表现及发热时的诊疗方案是什么？"],
+        [61, "What are the etiology and cell biology characteristics of leukemia?", "白血病的病因和细胞生物学特点是怎样的？"],
+        [62, "What are the core differences between acute leukemia and chronic leukemia?", "急性白血病与慢性白血病的核心区别是什么？"],
+        [63, "What is acute leukemia, and how do the FAB and WHO classifications differ in their features?", "急性白血病的定义及 FAB 分型与 WHO 分型的特点是什么？"],
+        [64, "What are the clinical manifestations of acute leukemia?", "急性白血病的临床表现有哪些？"],
+        [65, "What are the diagnostic criteria and prognostic risk-stratification factors for acute leukemia?", "急性白血病的诊断标准及预后分层因素有哪些？"],
+        [66, "Please outline the classification, diagnosis, and treatment of acute leukemia.", "急性白血病的分型、诊断和治疗是怎样的？"],
+        [67, "What are the chemotherapy principles and treatment goals at each stage of acute leukemia management?", "急性白血病的化疗原则及各阶段的目标是什么？"],
+        [68, "What is measurable residual disease (MRD), and what is its clinical significance in prognosis and post-remission therapy for acute leukemia?", "什么是可检测残留病（MRD）？它在急性白血病预后评估和缓解后治疗决策中的意义是什么？"],
+        [69, "What is the WHO classification of acute myeloid leukemia (AML), and what are the clinical features of its main subtypes?", "急性髓系白血病的 WHO 分型及各型的临床特点是什么？"],
+        [70, "What are the clinical manifestations and cytogenetic/molecular characteristics of acute promyelocytic leukemia (APL)?", "急性早幼粒细胞白血病的临床特点及遗传学特征是什么？"],
+        [71, "What is the targeted therapy regimen for acute promyelocytic leukemia?", "急性早幼粒细胞白血病的靶向治疗方案是什么？"],
+        [72, "What are the manifestations and management of differentiation syndrome during ATRA/ATO therapy for APL?", "急性早幼粒细胞白血病（APL）应用 ATRA/ATO 治疗期间的“分化综合征”有哪些表现？如何处理？"],
+        [73, "What are the immunophenotype, clinical features, and key points in the diagnosis and treatment of acute lymphoblastic leukemia (ALL)?", "急性淋巴细胞白血病的免疫分型、临床特点及诊疗关键点是什么？"],
+        [74, "What are the clinical features and treatment strategies for Philadelphia chromosome-positive (Ph+) ALL?", "Ph 染色体阳性急性淋巴细胞白血病的临床特点及治疗策略是什么？"],
+        [75, "What are the pathogenesis, clinical manifestations, and diagnostic methods for central nervous system leukemia (CNSL)?", "中枢神经系统白血病的发生机制、临床表现及诊断方法是什么？"],
+        [76, "What are the principles for preventing and treating central nervous system leukemia?", "中枢神经系统白血病的防治原则是什么？"],
+        [77, "What are the clinical phases of chronic myeloid leukemia (CML), and what characterizes each phase?", "慢性髓性白血病的临床分期及各期的特点是什么？"],
+        [78, "What are the genetic hallmark and targeted therapy for chronic myeloid leukemia?", "慢性髓性白血病的遗传学特征及靶向治疗是什么？"],
+        [79, "How do you diagnose, monitor, and manage chronic myeloid leukemia with targeted therapy?", "慢性粒细胞白血病的诊疗和靶向治疗是怎样的？"],
+        [80, "What are the response milestones (CHR, CCyR, MMR, DMR) and treatment-free remission (TFR) in TKI-treated CML, and which TKI overcomes the T315I mutation?", "CML 使用 TKI 治疗后的疗效反应定义（CHR、CCyR、MMR、DMR）及无治疗缓解（TFR）是什么？ABL1 T315I 突变选用什么药物？"],
+        [81, "What are the diagnostic criteria and immunophenotypic characteristics of chronic lymphocytic leukemia (CLL)?", "慢性淋巴细胞白血病的诊断标准及免疫表型特点是什么？"],
+        [82, "How is chronic lymphocytic leukemia staged clinically, and what are its treatment principles?", "慢性淋巴细胞白血病的临床分期及治疗原则是什么？"],
+        [83, "Why is watch-and-wait recommended for early-stage CLL, what are the indications to initiate therapy, and what is Richter transformation?", "为什么早期慢性淋巴细胞白血病（CLL）主张“观察等待”？有哪些启动治疗的指征？什么是 Richter 综合征？"],
+        [84, "What are the clinical features and management of hairy cell leukemia (HCL)?", "毛细胞白血病的临床特点及治疗是什么？"],
+        [85, "How is large granular lymphocyte (LGL) leukemia classified, and what are its clinical features?", "大颗粒淋巴细胞白血病的分类及临床特点是什么？"]
+    ]},
+    {title: "五、淋巴瘤（第 86–102 题）", questions: [
+        [86, "What is lymphoma, how is it classified, and what are the pathologic features of each category?", "淋巴瘤的定义及分类及各分类的病理特点是什么？"],
+        [87, "What are the pathologic classification and pathogenesis of lymphoma?", "淋巴瘤的病理分类和发病机制是怎样的？"],
+        [88, "Please outline the subtyping, diagnosis, and treatment principles of lymphoma.", "淋巴瘤的分型、诊断和治疗原则是怎样的？"],
+        [89, "What are the pathologic subtypes of Hodgkin lymphoma (HL) and their respective clinical features?", "霍奇金淋巴瘤的病理分型及各型的临床特点是什么？"],
+        [90, "What are the clinical manifestations of Hodgkin lymphoma?", "霍奇金淋巴瘤的临床表现有哪些？"],
+        [91, "What is the Ann Arbor staging system for Hodgkin lymphoma?", "霍奇金淋巴瘤的 Ann Arbor 分期是什么？"],
+        [92, "What are the treatment principles for Hodgkin lymphoma, and what is included in the ABVD regimen?", "霍奇金淋巴瘤的治疗原则及 ABVD 方案是什么？"],
+        [93, "What is the WHO classification of non-Hodgkin lymphoma (NHL), and which subtypes are most common?", "非霍奇金淋巴瘤的 WHO 分类及最常见亚型有哪些？"],
+        [94, "What are the clinical features and immunohistochemical characteristics of diffuse large B-cell lymphoma (DLBCL)?", "弥漫大 B 细胞淋巴瘤的临床特点及免疫组化特征是什么？"],
+        [95, "How is DLBCL subtyped by cell of origin, and what are its treatment principles?", "弥漫大 B 细胞淋巴瘤的细胞起源分型及治疗原则是什么？"],
+        [96, "What are the clinical features, grading, and treatment principles of follicular lymphoma (FL)?", "滤泡性淋巴瘤的临床特点、分级及治疗原则是什么？"],
+        [97, "What are the clinical features, immunophenotype, and treatment principles of mantle cell lymphoma (MCL)?", "套细胞淋巴瘤的临床特点、免疫表型及治疗原则是什么？"],
+        [98, "What are the clinical features, staging, and treatment principles of Burkitt lymphoma?", "Burkitt 淋巴瘤的临床特点、分期及治疗原则是什么？"],
+        [99, "What are marginal zone lymphoma (especially gastric MALT and H. pylori) and double-hit lymphoma? What are the 5 factors in the NHL International Prognostic Index (IPI)?", "什么是边缘区淋巴瘤（尤其是胃 MALT 淋巴瘤与幽门螺杆菌的关系）以及双重打击淋巴瘤？NHL 的国际预后指数（IPI）包含哪 5 项指标？"],
+        [100, "What is the Ann Arbor staging system, and what are the definition and clinical significance of B symptoms in lymphoma?", "淋巴瘤的 Ann Arbor 分期及 B 症状的定义与临床意义是什么？"],
+        [101, "What are the response categories defined in the Lugano classification for lymphoma response assessment?", "淋巴瘤疗效评估标准（Lugano 分类）中各项结果的定义是什么？"],
+        [102, "What are the common complications of lymphoma, and how should they be managed emergently?", "淋巴瘤的常见并发症及紧急处理原则是什么？"]
+    ]},
+    {title: "六、浆细胞疾病（第 103–115 题）", questions: [
+        [103, "What are the definition, etiology, and pathogenesis of multiple myeloma (MM)?", "多发性骨髓瘤的定义、病因及发病机制是什么？"],
+        [104, "What are the pathophysiologic features of multiple myeloma?", "多发性骨髓瘤的病理生理特点是怎样的？"],
+        [105, "What are the clinical manifestations of multiple myeloma?", "多发性骨髓瘤的临床表现有哪些？"],
+        [106, "What are the laboratory findings and diagnostic criteria for multiple myeloma?", "多发性骨髓瘤的实验室检查特点及诊断标准是什么？"],
+        [107, "What are the CRAB and SLiM criteria for multiple myeloma, and how do you distinguish active MM, smoldering MM, and MGUS?", "多发性骨髓瘤诊断中的 CRAB 与 SLiM 标准分别指什么？如何区分活动性骨髓瘤、冒烟性骨髓瘤与 MGUS？"],
+        [108, "What staging systems are used for multiple myeloma, and what is their clinical significance?", "多发性骨髓瘤的分期系统及其临床意义是什么？"],
+        [109, "What are the treatment principles, commonly used agents, and recent therapeutic advances in multiple myeloma?", "多发性骨髓瘤的治疗原则、常用药物及治疗进展是什么？"],
+        [110, "Please summarize the diagnostic and therapeutic approach to multiple myeloma.", "多发性骨髓瘤的诊疗方案是怎样的？"],
+        [111, "What are the definition, diagnostic criteria, and risk of progression for monoclonal gammopathy of undetermined significance (MGUS)?", "意义未明的单克隆丙种球蛋白病的定义、诊断标准及进展风险是什么？"],
+        [112, "What are the definition, clinical manifestations, diagnosis, and treatment principles of Waldenström macroglobulinemia (WM)?", "华氏巨球蛋白血症的定义、临床表现、诊断及治疗原则是什么？"],
+        [113, "What are the definition, diagnostic criteria, and treatment principles of POEMS syndrome?", "POEMS 综合征的定义、诊断标准及治疗原则是什么？"],
+        [114, "What are the clinical manifestations and treatment principles of primary light-chain (AL) amyloidosis?", "原发性轻链型淀粉样变性的临床表现及治疗原则是什么？"],
+        [115, "What are the definition, classification, and clinical features of heavy chain disease?", "重链病的定义、分类及临床特点是什么？"]
+    ]},
+    {title: "七、骨髓增生异常综合征（MDS）与骨髓增殖性肿瘤（MPN）（第 116–126 题）", questions: [
+        [116, "What are the definition, etiology, and pathogenesis of myelodysplastic syndromes/neoplasms (MDS)?", "骨髓增生异常综合征的定义、病因及发病机制是什么？"],
+        [117, "What is the WHO classification of MDS, and what are the features of each subtype?", "骨髓增生异常综合征的 WHO 分型及各型的特点是什么？"],
+        [118, "What are the clinical manifestations and prognostic scoring (risk stratification) systems for MDS?", "骨髓增生异常综合征的临床表现及预后评分（危险分层）系统是什么？"],
+        [119, "Why did the 5th edition WHO classification rename MDS to myelodysplastic neoplasms, and how does IPSS-M differ from IPSS-R?", "WHO 第五版为何将 MDS 更名为“骨髓增生异常性肿瘤”？IPSS-R 与 IPSS-M 预后模型有什么区别？"],
+        [120, "What are the treatment principles for MDS and the indications for each therapeutic modality?", "骨髓增生异常综合征的治疗原则及各种治疗的适应证是什么？"],
+        [121, "How do you diagnose and manage myelodysplastic neoplasms (MDS)?", "骨髓增生异常综合征如何诊疗？"],
+        [122, "What is the basic concept of myeloproliferative neoplasms (MPNs)?", "骨髓增殖性肿瘤的基本概念是什么？"],
+        [123, "How are MPNs classified, and what are the clinical features and key distinguishing points of each subtype?", "骨髓增殖性肿瘤的分类、各型临床特点及鉴别要点是什么？"],
+        [124, "What are the diagnostic criteria and treatment principles for polycythemia vera (PV)?", "真性红细胞增多症的诊断标准及治疗原则是什么？"],
+        [125, "What are the diagnostic criteria and treatment principles for essential thrombocythemia (ET)?", "原发性血小板增多症的诊断标准及治疗原则是什么？"],
+        [126, "What are the clinical manifestations, diagnosis, and treatment principles of primary myelofibrosis (PMF)?", "原发性骨髓纤维化的临床表现、诊断及治疗原则是什么？"]
+    ]},
+    {title: "八、出凝血疾病与血栓（第 127–144 题）", questions: [
+        [127, "Please describe the normal mechanisms of hemostasis.", "正常的止血机制是什么？"],
+        [128, "What are the functions of platelets and their role in hemostasis?", "血小板功能及其在止血过程中的作用是什么？"],
+        [129, "How are the coagulation and fibrinolytic systems composed, and how is their balance regulated?", "凝血与纤溶系统的组成和平衡调节是怎样的？"],
+        [130, "How does the cell-based (two-stage initiation and amplification) model of coagulation differ from the classic cascade model, and what are the major physiologic anticoagulant systems?", "现代凝血学说（启动与放大两阶段）与传统瀑布学说有何不同？生理性抗凝系统主要包括哪些？"],
+        [131, "How are bleeding disorders classified, and what are their underlying pathogenetic mechanisms?", "出血性疾病的分类和发病机制是怎样的？"],
+        [132, "What is the screening workflow and which common laboratory tests are used for bleeding disorders?", "出血性疾病的筛查流程及常用实验室检查有哪些？"],
+        [133, "How do you interpret BT, PLT, PT, APTT, TT, fibrinogen, and FDP/D-dimer systematically to differentiate common bleeding disorders?", "如何结合 BT、PLT、PT、APTT、TT、Fbg 和 FDP/D-二聚体结果，对常见出血性疾病进行程序性鉴别？"],
+        [134, "What are the mechanisms and risk factors for thrombosis?", "血栓形成的机制和危险因素有哪些？"],
+        [135, "What is thrombophilia (inherited vs. acquired), and what are its clinical features and indications for screening?", "什么是易栓症（遗传性 vs 获得性）？其临床特征及筛查指征是什么？"],
+        [136, "How do the treatment principles differ between venous and arterial thrombosis? What is heparin-induced thrombocytopenia (HIT), and how should it be managed?", "静脉血栓与动脉血栓的治疗原则有何不同？什么是肝素诱导的血小板减少症（HIT），发生后如何处理？"],
+        [137, "How do you diagnose and treat immune thrombocytopenia (ITP)?", "免疫性（特发性）血小板减少症如何诊断和治疗？"],
+        [138, "What are the key points in diagnosing and managing IgA vasculitis (Henoch–Schönlein purpura)?", "过敏性紫癜的诊疗要点有哪些？"],
+        [139, "What are the clinical features, diagnosis, and emergency management of thrombotic thrombocytopenic purpura (TTP)?", "血栓性血小板减少性紫癜（TTP）的临床特点、诊疗及急救处理是怎样的？"],
+        [140, "What are the triggers, diagnosis, and treatment measures for disseminated intravascular coagulation (DIC)?", "弥散性血管内凝血（DIC）的诱因、诊断及治疗措施是怎样的？"],
+        [141, "What are the ISTH and Chinese CDSS scoring systems for DIC diagnosis, and what are the indications and contraindications for heparin therapy in DIC?", "请简述 DIC 的诊断积分系统（ISTH 与中国 CDSS 积分）及肝素抗凝的指征与禁忌。"],
+        [142, "How is hemophilia diagnosed, and how is factor replacement therapy administered?", "血友病如何诊断和进行替代治疗？"],
+        [143, "What are the inheritance pattern of hemophilia A/B, the dosing formulas for factor VIII/IX replacement, and the RICE principle for acute hemarthrosis?", "血友病 A/B 的遗传规律、替代治疗剂量计算公式，以及急性关节出血的 RICE 原则是什么？"],
+        [144, "What are the pathogenesis, classification (types 1, 2A/2B/2M/2N, and 3), and diagnostic features of von Willebrand disease (vWD), and which subtypes respond to DDAVP?", "血管性血友病（vWD）的发病机制、分型（1、2A/2B/2M/2N、3 型）及实验室诊断要点是什么？去氨加压素（DDAVP）适用于哪些亚型？"]
+    ]},
+    {title: "九、造血干细胞移植、细胞免疫治疗与相关专题（第 145–156 题）", questions: [
+        [145, "What are the definition, classification, diagnostic criteria, and treatment principles of hemophagocytic lymphohistiocytosis (HLH)?", "噬血细胞性淋巴组织细胞增生症的定义、分类、诊断标准及治疗原则是什么？"],
+        [146, "What are the definition, causes, clinical manifestations, and treatment principles of hypersplenism?", "脾功能亢进的定义、病因、临床表现及治疗原则是什么？"],
+        [147, "How is hematopoietic stem cell transplantation (HSCT) classified, and what are its indications and common complications?", "造血干细胞移植的分类、各自的适应证及常见并发症是什么？"],
+        [148, "What are the types of conditioning regimens for allogeneic HSCT, and what are the advantages and disadvantages of each?", "异基因造血干细胞移植的预处理方案的分类及各自的优缺点是什么？"],
+        [149, "What are the classification, clinical manifestations, prevention, and treatment principles of graft-versus-host disease (GVHD)?", "移植物抗宿主病的分类、临床表现及预防与治疗原则是什么？"],
+        [150, "How do you recognize and manage common post-HSCT complications?", "造血干细胞移植后常见并发症的识别与处理原则是什么？"],
+        [151, "Explain the inheritance and significance of high-resolution HLA typing in HSCT, as well as the classic manifestations and risk factors of hepatic sinusoidal obstruction syndrome (HSOS).", "简述造血干细胞移植中 HLA 配型的遗传规律与高分辨配型意义，以及肝窦阻塞综合征（HSOS）的典型表现与危险因素。"],
+        [152, "What are the definition, risk factors, clinical manifestations, and treatment principles of post-transplant lymphoproliferative disorder (PTLD)?", "移植后淋巴细胞增殖性疾病的定义、危险因素、临床表现及治疗原则是什么？"],
+        [153, "Briefly describe the structural evolution and features of first- through fourth-generation CAR-T cells.", "简述第一代至第四代 CAR-T 细胞的结构演变与各自特点。"],
+        [154, "What are the main targets, indications, and complete clinical workflow of CAR-T cell therapy in hematologic malignancies?", "CAR-T 细胞治疗在血液肿瘤中的主要靶点、适应证及完整治疗流程是什么？"],
+        [155, "What are the major complications of CAR-T therapy? How do you differentiate and manage CRS and ICANS, and why is tocilizumab not used for isolated ICANS?", "CAR-T 治疗常见并发症有哪些？细胞因子释放综合征（CRS）与免疫效应细胞相关神经毒性综合征（ICANS）如何鉴别与处理（为什么托珠单抗不适用于单纯 ICANS）？"],
+        [156, "What are the definition, causes, clinical manifestations, and treatment principles of iron overload?", "铁过载的定义、病因、临床表现及治疗原则是什么？"]
+    ]},
+    {title: "十、临床技能、临床思维与急症处理（第 157–181 题）", questions: [
+        [157, "What are the key elements of history-taking and focused physical examination in hematology?", "血液科病史采集和专科查体的要点有哪些？"],
+        [158, "What is your systematic approach to interpreting a complete blood count (CBC) and bone marrow aspirate report?", "血常规和骨髓象结果的判读思路是怎样的？"],
+        [159, "How do you interpret the anemia panel (ferritin/iron studies, folate, vitamin B12) and coagulation studies?", "贫血三项和凝血功能检查如何判读？"],
+        [160, "What are the indications, contraindications, key procedural steps, and precautions for bone marrow aspiration and biopsy?", "骨髓穿刺、骨髓活检的适应症、禁忌症及操作要点、注意事项有哪些？"],
+        [161, "How would you approach the diagnosis and management of a patient presenting with pancytopenia?", "接诊一例全血细胞减少的患者，你的诊疗思路是什么？"],
+        [162, "How would you rapidly evaluate and manage a leukemia patient presenting with fever and bleeding?", "一名发热伴出血的白血病患者，如何快速评估病情并处理？"],
+        [163, "How do you distinguish thrombocytopenia caused by decreased production from that caused by increased destruction?", "如何鉴别血小板减少是生成不足还是破坏过多？"],
+        [164, "How do you rapidly assess the severity of anemia and formulate an initial treatment plan?", "如何快速判断贫血的严重程度并制定初步治疗方案？"],
+        [165, "How would you provide supportive management for bone pain and renal impairment in a patient with multiple myeloma?", "多发性骨髓瘤患者出现骨痛、肾功能损伤，如何对症处理？"],
+        [166, "In a lymphoma patient with recurrent fever, how do you differentiate between neoplastic (tumor) fever and infectious fever?", "淋巴瘤患者反复发热，如何区分癌性发热与感染性发热？"],
+        [167, "What are the indications, precautions, and management of adverse reactions for blood component transfusion?", "成分输血的指征、注意事项及不良反应如何处理？"],
+        [168, "What is autologous blood transfusion, what are its three forms, indications, and contraindications, and why are cellular blood products irradiated before transfusion?", "什么是自体输血？其三种形式、适应证和禁忌证分别是什么？输血前为何要对含细胞成分血进行辐照？"],
+        [169, "What are TRALI, TACO, and platelet transfusion refractoriness (PTR), and how are they recognized and prevented clinically?", "什么是输血相关急性肺损伤（TRALI）、输血相关循环超负荷（TACO）及血小板无效输注（PTR）？临床上如何识别与预防？"],
+        [170, "How are common hematology chemotherapy drugs classified, and what are their major adverse effects, proper administration guidelines, and monitoring priorities?", "血液内科常用化疗药物的分类、主要不良反应及规范使用与监护要点是什么？"],
+        [171, "What measures would you take if a patient develops severe myelosuppression after chemotherapy?", "化疗后患者出现严重骨髓抑制，你会采取哪些措施？"],
+        [172, "What are the key measures for infection prevention and control in patients with hematologic diseases?", "血液病患者感染防控的要点有哪些？"],
+        [173, "What are the common hematologic emergencies, and what are the principles for their recognition and emergency management?", "血液系统疾病的常见急症的识别与紧急处理原则是什么？"],
+        [174, "What is the emergency management protocol for febrile neutropenia?", "粒细胞缺乏伴发热的急救流程是怎样的？"],
+        [175, "How do you recognize and emergently manage severe acute hemolytic crisis?", "严重溶血急症如何识别和急救？"],
+        [176, "How do you provide emergency management for intracranial hemorrhage and massive gastrointestinal bleeding?", "颅内出血和消化道大出血如何急救？"],
+        [177, "How do you emergently manage acute disseminated intravascular coagulation (DIC)?", "弥散性血管内凝血如何急救处理？"],
+        [178, "How do you emergently manage hyperleukocytosis / leukostasis syndrome?", "高白细胞淤滞综合征如何急救？"],
+        [179, "How do you emergently manage tumor lysis syndrome (TLS)?", "肿瘤溶解综合征如何急救处理？"],
+        [180, "What is the emergency management protocol for acute transfusion reactions?", "输血反应的急救与处理流程是怎样的？"],
+        [181, "How do you coordinate resuscitation efforts for critically ill hematology patients?", "血液科危重患者如何进行抢救配合？"]
+    ]},
+    {title: "十一、科研素养、医患沟通与职业道德（第 182–195 题）", questions: [
+        [182, "Have you participated in any research projects as an undergraduate? If so, please briefly describe them.", "本科阶段是否参与过科研项目？请简单介绍。"],
+        [183, "Are you familiar with current research hotspots and frontier directions in hematology?", "你了解血液内科目前的科研热点和前沿方向吗？"],
+        [184, "During your graduate studies, which area of hematology research would you like to focus on, and why?", "如果读研，你想从事血液内科哪方面的科研研究？为什么？"],
+        [185, "What are the recent advances in targeted therapy and immunotherapy for hematologic malignancies?", "靶向治疗、免疫治疗在血液肿瘤中的应用进展有哪些？"],
+        [186, "How is evidence-based medicine applied to clinical decision-making in hematology?", "你了解循证医学在血液内科诊疗中的应用吗？"],
+        [187, "How would you design a simple observational clinical study in hematology?", "如何设计一个简单的血液内科临床观察研究？"],
+        [188, "Have you read any high-impact papers in hematology? What key takeaways did you gain from them?", "你是否阅读过血液内科相关高分文献？谈谈收获。"],
+        [189, "What is your approach to developing research ideas and reading literature in hematology, and why is literature reading important for both clinical practice and research?", "血液科相关的科研思路和文献阅读方法是怎样的？（简述文献阅读对临床和科研的重要性）"],
+        [190, "How do you plan to balance clinical training and research responsibilities during your master's program?", "读研期间如何平衡临床学习与科研任务？"],
+        [191, "What do you think is the core component of developing research competence during a master's program?", "你认为硕士阶段科研能力培养的核心是什么？"],
+        [192, "How can clinical practice and scientific research be effectively integrated in hematology?", "血液科科研与临床结合的实践思路是怎样的？"],
+        [193, "What is your understanding of doctor–patient communication, and how do you handle communication challenges and disputes in hematology?", "你对医患沟通有什么理解？血液科医患沟通技巧和纠纷如何应对？"],
+        [194, "How would you handle unexpected or emergency clinical scenarios in daily hematology practice?", "血液科临床工作中应急应变案例如何处理？"],
+        [195, "What are the expectations for professionalism and medical ethics for a hematologist?", "血液科医生的职业素养和医德医风要求有哪些？"]
+    ]},
+    {title: "十二、血液科相关名词解释（第 196–210 题）", questions: [
+        [196, "Hematopoietic Stem Cell, HSC", "造血干细胞"],
+        [197, "Bone Marrow Picture", "骨髓象"],
+        [198, "Bone Marrow Biopsy", "骨髓活检"],
+        [199, "Hematocrit, Hct", "血细胞比容"],
+        [200, "Reticulocyte", "网织红细胞"],
+        [201, "Pancytopenia", "全血细胞减少"],
+        [202, "Myelofibrosis", "骨髓纤维化"],
+        [203, "Extramedullary Hematopoiesis", "髓外造血"],
+        [204, "Anemia", "贫血"],
+        [205, "Iron Deficiency Anemia, IDA", "缺铁性贫血"],
+        [206, "Megaloblastic Anemia", "巨幼细胞性贫血"],
+        [207, "Aplastic Anemia, AA", "再生障碍性贫血"],
+        [208, "Hemolytic Anemia", "溶血性贫血"],
+        [209, "Intravascular Hemolysis", "血管内溶血"],
+        [210, "Extravascular Hemolysis", "血管外溶血"]
+    ]}
+];
+const $ = id => document.getElementById(id);
+const items = chapters.flatMap((chapter, index) => chapter.questions.map(([id,en,zh]) =>
+    ({id,en,zh,index,search:(en+' '+zh).toLowerCase()})));
+const key = 'branriver.hematology.v1';
+let marks = {};
+function storageWarning(){
+    $('storage').textContent = '浏览器存储不可用，进度仅在本次打开时有效。';
+}
+try {
+    const data = JSON.parse(localStorage.getItem(key));
+    if (data && typeof data === 'object') marks = data;
+} catch { storageWarning(); }
+
+if (location.protocol === 'file:') {
+    $('download').hidden = true;
+    $('guide').hidden = true;
+    document.querySelectorAll('.home').forEach(a => a.href='https://branriver.com/#formal-content');
+}
+const labels = {star:'☆ 收藏',review:'待复习',done:'已掌握'};
+function card(item){
+    const article = document.createElement('article');
+    article.dataset.id = item.id;
+    article.innerHTML = '<span class="number"></span><div class="body"><p class="en" lang="en"></p><p class="zh"></p><div class="marks"></div></div>';
+    article.querySelector('.number').textContent = String(item.id).padStart(3,'0');
+    article.querySelector('.en').textContent = item.en;
+    article.querySelector('.zh').textContent = item.zh;
+    for(const [name,label] of Object.entries(labels)){
+        const button = document.createElement('button');
+        button.dataset.mark = name;
+        button.textContent = label;
+        button.setAttribute('aria-pressed',!!marks[item.id]?.[name]);
+        article.querySelector('.marks').append(button);
+    }
+    return article;
+}
+const sections = chapters.map(({title},index) => {
+    $('chapter').add(new Option(title,index));
+    const section = document.createElement('section');
+    const heading = document.createElement('h2');
+    heading.textContent = title;
+    section.append(heading);
+    $('list').append(section);
+    return section;
+});
+for (const item of items){
+    item.element = card(item);
+    sections[item.index].append(item.element);
+}
+function update(){
+    const count = name => items.filter(q => marks[q.id]?.[name]).length;
+    $('done').textContent = document.querySelector('progress').value = count('done');
+    $('stars').textContent = '收藏 '+count('star');
+    $('review').textContent = '待复习 '+count('review');
+    const query = $('query').value.trim().toLowerCase();
+    const chapter = $('chapter').value;
+    const state = $('filter').value;
+    const visible = new Set();
+    let total = 0;
+    for (const q of items){
+        const m = marks[q.id] || {};
+        const matchesState = state === 'new' ? !m.done && !m.review : !state || m[state];
+        const matchesQuery = /^\d+$/.test(query) ? q.id === Number(query) : q.search.includes(query);
+        const show = matchesState && matchesQuery && (!chapter || q.index === Number(chapter));
+        q.element.hidden = !show;
+        if(show){ visible.add(q.index); total++; }
+    }
+    sections.forEach((section,i) => section.hidden = !visible.has(i));
+    $('results').textContent = '显示 '+total+' / '+items.length+' 条';
+    $('empty').hidden = total > 0;
+}
+document.addEventListener('click',event => {
+    const button = event.target.closest('[data-mark]');
+    if(!button) return;
+    const id = button.closest('article').dataset.id;
+    const name = button.dataset.mark;
+    const m = marks[id] ||= {};
+    m[name] = !m[name];
+    if(m[name] && name !== 'star') m[name === 'done' ? 'review' : 'done'] = false;
+    try { localStorage.setItem(key,JSON.stringify(marks)); } catch { storageWarning(); }
+    document.querySelectorAll('article[data-id="'+id+'"] button').forEach(b =>
+        b.setAttribute('aria-pressed',!!m[b.dataset.mark]));
+    update();
+});
+$('query').oninput = $('chapter').onchange = $('filter').onchange = update;
+$('language').onchange = () => $('list').dataset.lang = $('language').value;
+$('reset').onclick = () => {
+    $('query').value = $('chapter').value = $('filter').value = '';
+    update();
+};
+update();
+
+let sample, current, timer;
+function showRound(){
+    clearInterval(timer);
+    const finished = current === sample.length;
+    $('timing').hidden = $('reveal').hidden = finished;
+    $('mock').scrollTop = 0;
+    if(finished){
+        $('round').textContent = '本轮 5 题已完成';
+        $('question').replaceChildren(...sample.map(card));
+        $('next').textContent = '再练一轮';
+        return;
+    }
+    $('round').textContent = '模拟面试 · '+(current+1)+' / 5';
+    $('next').textContent = current === 4 ? '完成本轮' : '下一题 →';
+    const question = card(sample[current]);
+    $('question').replaceChildren(question);
+    const translation = question.querySelector('.zh');
+    translation.hidden = true;
+    $('reveal').textContent = '显示中文';
+    $('reveal').onclick = () => {
+        translation.hidden = !translation.hidden;
+        $('reveal').textContent = translation.hidden ? '显示中文' : '隐藏中文';
+    };
+    const end = Date.now()+90000;
+    function tick(){
+        const left = Math.max(0,Math.ceil((end-Date.now())/1000));
+        $('clock').textContent = left ? '0'+Math.floor(left/60)+':'+String(left%60).padStart(2,'0') : '时间到';
+        if(!left) clearInterval(timer);
+    }
+    tick();
+    timer = setInterval(tick,500);
+}
+function start(){
+    const pool = items.filter(q => q.id <= 195);
+    sample = Array.from({length:5},() => pool.splice(Math.floor(Math.random()*pool.length),1)[0]);
+    current = 0;
+    showRound();
+    if(!$('mock').open) $('mock').showModal();
+}
+$('start').onclick = start;
+$('next').onclick = () => current === sample.length ? start() : (++current,showRound());
+$('exit').onclick = () => $('mock').close();
+$('mock').onclose = () => clearInterval(timer);
+</script>
+</body>
+</html>

@@ -111,6 +111,7 @@ a:hover { text-decoration: underline; }
 
 .site-nav {
     display: flex;
+    flex-wrap: wrap;
     gap: 18px;
     font-size: 14px;
 }
@@ -633,7 +634,7 @@ h1 {
     }
 
     .site-header .header-quote,
-    .site-header .site-nav {
+    .site-header .site-nav a:not([href="#resources"]) {
         display: none !important;
     }
 
@@ -723,4 +724,27 @@ h1 {
     #hero-section .scroll-arrow {
         animation: none;
     }
+}
+
+#resources { scroll-margin-top: 150px; }
+.study-resource {
+    padding: clamp(18px, 3vw, 30px);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+}
+.study-resource h3 { margin: 0 0 10px; font-size: 21px; }
+.study-resource h3 a { color: var(--brand-deep); }
+.study-actions { display: flex; gap: 12px 24px; flex-wrap: wrap; align-items: center; margin-top: 20px; }
+.study-actions a:first-child { color: white; background: var(--brand-deep); padding: 9px 18px; }
+@media (min-width: 769px) and (max-width: 900px) {
+    #resources { scroll-margin-top: 260px; }
+}
+@media (max-width: 768px) {
+    #resources { scroll-margin-top: 68px; }
+    .header-tools { align-items: center; justify-content: space-between; }
+    .site-nav { font-size: 13px; }
+}
+@media (max-width: 370px) {
+    .header-tools::before { display: none; }
 }
