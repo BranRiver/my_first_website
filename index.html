@@ -70,7 +70,7 @@
             </div>
 
             <aside class="hero-aside">
-                <img class="profile-photo" src="images/branriver_selfie.png" alt="BranRiver 的头像">
+                <img class="profile-photo" src="images/branriver_portrait.jpg" alt="BranRiver 的头像">
                 <p class="photo-caption">这里会逐步整理我的学习记录、研究兴趣和未来想继续深入的问题。</p>
             </aside>
         </section>
@@ -249,6 +249,10 @@
                 applyFormalContentOffset();
             });
 
+            // Skip the welcome animation when switching back to Chinese.
+            if (location.hash === "#formal-content") {
+                formalContent.scrollIntoView({ behavior: "instant", block: "start" });
+            }
             updateNavbarVisibility();
             applyFormalContentOffset();
         })();
